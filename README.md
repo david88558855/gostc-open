@@ -1,13 +1,6 @@
-# 归档该开源项目
-新版的EasyFrp持续迭代中(新版不开源)，不在维护该开源项目，项目可以用来参考集成Frp，也对Frp也进行了小的二改，更方便的集成到项目中
-
 # 介绍
 
 基于Frp开发的内网穿透管理平台，支持多用户、多节点，支持速率，中心化配置，通过网页修改配置，实时生效。
-
-[GOST开源地址](https://github.com/go-gost/gost)
-
-[FRP开源地址](https://github.com/fatedier/frp)
 
 如果想快速体验，可直接使用我提供的服务
 
@@ -279,7 +272,3 @@ go build -ldflags="-H windowsgui -w -s" -o gostc-gui.exe ./gui/
 如果后台管理服务不启用SSL，需要设置--tls=false
 
 -addr指定的127.0.0.1:8080修改为实际的后台管理
-
-## 赞助
-<img style="width: 40%;display: inline-block" src="https://raw.githubusercontent.com/SianHH/gostc-open/main/images/zfb.png" alt=""/>
-<img style="width: 40%;display: inline-block" src="https://raw.githubusercontent.com/SianHH/gostc-open/main/images/wx.png" alt=""/>
